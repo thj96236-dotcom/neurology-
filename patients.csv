@@ -1,0 +1,5 @@
+name,patient_id,doctor,phone,contacted,stroke_type,NIHSS,age,BP_high,clinical_feature,duration,diabetes,AF,LDL,last_visit_date
+张三,001,医生A,13800000000,0,TIA,2,68,1,unilateral,20,0,0,120,2024-03-01
+李四,002,医生B,13900000000,1,minor_stroke,3,72,1,speech,15,1,1,80,2024-02-01
+王五,003,医生A,13700000000,0,major_stroke,8,60,0,unilateral,30,1,0,100,2024-03-20
+赵六,004,医生B,13600000000,0,TIA,1,55,0,none,5,0,0,90,2024-01-15
